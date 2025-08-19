@@ -1,0 +1,18 @@
+{
+  "Student": [
+    {
+      "name": "aman",
+      "city": "sehore",
+      "age": "23",
+      "contact": "1239485903",
+      "id": "d279"
+    },
+    {
+      "id": "fae8",
+      "name": "aman",
+      "city": "bhopal",
+      "age": "23",
+      "contact": "4959"
+    }
+  ]
+}
